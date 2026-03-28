@@ -1,5 +1,6 @@
-package com.app.dealer_vehicle.config;
+package com.app.dealer_vehicle.config.SecurityConfig;
 
+import com.app.dealer_vehicle.config.JwtAuthenticationFilter;
 import com.app.dealer_vehicle.entity.UserCredintials;
 import com.app.dealer_vehicle.repository.UserRepository;
 import jakarta.servlet.http.HttpServletResponse;

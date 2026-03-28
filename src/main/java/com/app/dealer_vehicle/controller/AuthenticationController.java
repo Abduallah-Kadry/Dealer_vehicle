@@ -40,7 +40,7 @@ public class AuthenticationController {
     public ResponseEntity<ApiResponse> register(@Valid @RequestBody RegisterRequest registerRequest) {
         authenticationService.register(registerRequest);
         return ResponseEntity.ok()
-                .body(new ApiResponse<>(HttpStatus.OK, "Registered successfully",
+                .body(new ApiResponse<>(HttpStatus.CREATED, "Registered successfully",
                         null));
     }
 
